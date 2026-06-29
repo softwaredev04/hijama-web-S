@@ -4,7 +4,7 @@ import femaleImg from "../assets/hero1.jpeg";
 import maleImg from "../assets/hijama.jpeg";
 import practitionerImg from "../assets/training.jpeg";
 import cuppingImg from "../assets/hijama.jpeg";
-import massageImg from "../assets/massageCupping.jpeg";
+// massageImg removed
 import healthcareImg from "../assets/hijama.jpeg";
 
 const courses = [
@@ -48,16 +48,9 @@ const courses = [
     weeks: "6 Weeks",
     certified: "Certified",
   },
+  // Massage Cupping Therapy removed
   {
-    id: 5,
-    image: massageImg,
-    tags: [{ label: "Massage Therapy", color: "bg-gray-700" }],
-    title: "Massage Cupping Therapy Course",
-    weeks: "6 Weeks",
-    certified: "Certified",
-  },
-  {
-    id: 6,
+    id: 6, // id updated to maintain uniqueness
     image: healthcareImg,
     tags: [
       { label: "Healthcare", color: "bg-gray-700" },
@@ -92,26 +85,26 @@ function CourseCard({ course }) {
       </div>
 
       {/* Bottom Content */}
-<div className="absolute bottom-0 left-0 right-0 p-4">
-  <h3 className="text-white font-semibold text-xl md:text-lg mb-1 lg:text-2xl">
-    {course.title}
-  </h3>
-  {course.desc && (
-    <p className="text-white/70 text-sm mb-2 leading-relaxed lg:text-md max-w-2xl">
-      {course.desc}
-    </p>
-  )}
-  <div className="flex items-center gap-4 text-white/60 text-sm">
-    <span className="flex items-center gap-1">
-      <span className="w-1.5 h-1.5 rounded-full bg-white/60 inline-block" />
-      {course.weeks}
-    </span>
-    <span className="flex items-center gap-1">
-      <span className="w-1.5 h-1.5 rounded-full bg-white/60 inline-block" />
-      {course.certified}
-    </span>
-  </div>
-</div>
+      <div className="absolute bottom-0 left-0 right-0 p-4">
+        <h3 className="text-white font-semibold text-xl md:text-lg mb-1 lg:text-2xl">
+          {course.title}
+        </h3>
+        {course.desc && (
+          <p className="text-white/70 text-sm mb-2 leading-relaxed lg:text-md max-w-2xl">
+            {course.desc}
+          </p>
+        )}
+        <div className="flex items-center gap-4 text-white/60 text-sm">
+          <span className="flex items-center gap-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-white/60 inline-block" />
+            {course.weeks}
+          </span>
+          <span className="flex items-center gap-1">
+            <span className="w-1.5 h-1.5 rounded-full bg-white/60 inline-block" />
+            {course.certified}
+          </span>
+        </div>
+      </div>
     </div>
   );
 }
@@ -135,51 +128,50 @@ export default function Programmes() {
         </p>
       </div>
 
-     {/* Grid */}
-<div className="flex flex-col gap-4">
-  
-  {/* Top Row */}
-  <div className="flex gap-4 h-[520px]">
-    
-    {/* Large Card - Female */}
-    <div className="w-[58%] flex-shrink-0">
-      <CourseCard course={courses[0]} />
-    </div>
+      {/* Grid */}
+      <div className="flex flex-col gap-4">
+        
+        {/* Top Row */}
+        <div className="flex gap-4 h-[520px]">
+          
+          {/* Large Card - Female (index 0) */}
+          <div className="w-[58%] flex-shrink-0">
+            <CourseCard course={courses[0]} />
+          </div>
 
-   {/* Right Column - Male & Practitioner stacked */}
-<div className="flex flex-col gap-5 flex-1">
-  <div className="h-[248px]">
-    <CourseCard course={courses[1]} />
-  </div>
-  <div className="h-[248px]">
-    <CourseCard course={courses[2]} />
-  </div>
-</div>
+          {/* Right Column - Male & Practitioner stacked (indices 1,2) */}
+          <div className="flex flex-col gap-5 flex-1">
+            <div className="h-[248px]">
+              <CourseCard course={courses[1]} />
+            </div>
+            <div className="h-[248px]">
+              <CourseCard course={courses[2]} />
+            </div>
+          </div>
 
-  </div>
+        </div>
 
-  {/* Bottom Row - 3 equal cards */}
-  <div className="flex gap-4 h-[280px]">
-    <div className="flex-1">
-      <CourseCard course={courses[3]} />
-    </div>
-    <div className="flex-1">
-      <CourseCard course={courses[4]} />
-    </div>
-    <div className="flex-1">
-      <CourseCard course={courses[5]} />
-    </div>
-  </div>
+        {/* Bottom Row – now only 2 cards: Cupping (index 3) and Healthcare (index 4) */}
+        <div className="flex gap-4 h-[280px]">
+          <div className="flex-1">
+            <CourseCard course={courses[3]} />
+          </div>
+          <div className="flex-1">
+            <CourseCard course={courses[4]} />
+          </div>
+        </div>
 
-</div>
-     {/* View All Button */}
-<div className="flex justify-end mt-8">
-  <a
-    href="#"
-    className="bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors duration-200" >
-    View All Programmes
-  </a>
-</div>
+      </div>
+
+      {/* View All Button */}
+      <div className="flex justify-end mt-8">
+        <a
+          href="#"
+          className="bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-6 py-3 rounded-full transition-colors duration-200"
+        >
+          View All Programmes
+        </a>
+      </div>
     </section>
   );
 }

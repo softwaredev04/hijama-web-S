@@ -1,5 +1,5 @@
 import React from "react";
-import { FaInstagram, FaFacebookF, FaYoutube, FaTwitter } from "react-icons/fa";
+import { FaInstagram, FaFacebookF, FaYoutube, FaTwitter, FaWhatsapp } from "react-icons/fa";
 import logo from "../assets/logo.png";
 
 export default function Footer() {
@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
 
         <div className="flex flex-col gap-4">
-            <img src={logo} alt="HijamaNation" className="h-10 w-auto object-contain self-start" />
+          <img src={logo} alt="HijamaNation" className="h-10 w-auto object-contain self-start" />
           <p className="text-white/50 text-sm leading-relaxed">
             Empowering Muslim women through world-class Hijama practitioner training since 2011.
           </p>
@@ -24,6 +24,13 @@ export default function Footer() {
             </a>
             <a href="#" className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white/50 hover:text-white transition-all duration-200 text-sm">
               <FaTwitter />
+            </a>
+            {/* 👇 WhatsApp icon added here */}
+            <a
+              href="#"
+              className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-white/50 hover:text-white transition-all duration-200 text-sm"
+            >
+              <FaWhatsapp />
             </a>
           </div>
           <div className="flex items-center gap-2 text-white/40 text-sm mt-2">
