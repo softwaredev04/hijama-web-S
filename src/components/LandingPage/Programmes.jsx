@@ -1,11 +1,11 @@
 import React from "react";
 
-import femaleImg from "../assets/hero1.jpeg";
-import maleImg from "../assets/hijama.jpeg";
-import practitionerImg from "../assets/training.jpeg";
-import cuppingImg from "../assets/hijama.jpeg";
+import femaleImg from "../../assets/hero1.jpeg";
+import maleImg from "../../assets/hijama.jpeg";
+import practitionerImg from "../../assets/training.jpeg";
+import cuppingImg from "../../assets/hijama.jpeg";
 // massageImg removed
-import healthcareImg from "../assets/hijama.jpeg";
+import healthcareImg from "../../assets/hijama.jpeg";
 
 const courses = [
   {

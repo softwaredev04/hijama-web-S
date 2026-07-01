@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from "react";
-import healthcareImg from "../assets/Healthcare Professionals.png";
+import healthcareImg from "../../assets/Healthcare Professionals.png";
 
 const checkpoints = [
   { text: "Over 13 years teaching Hijama nationally and internationally" },
-  { text: "Trained and certified over 1,000 students across the UK" },
+  { text: "Trained and certified over 4,000 students across the UK" },
   { text: "Committed to safe, ethical, and Sunnah-compliant practice" },
   { text: "Dedicated to reviving Prophetic medicine in modern communities" },
   { text: "Ongoing CPD and integration of current healthcare standards" },
@@ -305,7 +305,7 @@ export default function AboutSection() {
 
             <blockquote className={`hn-quote-block ${sectionInView ? "visible" : ""}`}>
               <p className="hn-quote">
-                Our mission is not just to certify — it is to equip every student with the
+                Our mission is not just to certify    it is to equip every student with the
                 knowledge, ethics, and confidence to revive Prophetic medicine in their communities.
               </p>
             </blockquote>
@@ -314,7 +314,7 @@ export default function AboutSection() {
               Founded in 2011, Hijama Nation was built on a deep belief that Prophetic medicine
               deserves the same respect, rigour, and professionalism as modern healthcare.
               Our comprehensive training combines authentic Islamic principles with modern clinical
-              standards — ensuring every student gains both theoretical understanding and real-world
+              standards ensuring every student gains both theoretical understanding and real-world
               practical skills.
             </p>
 

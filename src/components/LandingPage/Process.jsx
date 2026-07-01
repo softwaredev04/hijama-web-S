@@ -324,7 +324,7 @@ export default function ProcessOfDiscovery() {
             Process of <em>Discovery</em>
           </h2>
           <p className={`pod-subhead ${headerInView ? "visible" : ""}`}>
-            From ancient observation to modern validation — how Hijama knowledge was built,
+            From ancient observation to modern validation    how Hijama knowledge was built,
             preserved, and continues to grow.
           </p>
         </div>

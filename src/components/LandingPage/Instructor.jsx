@@ -1,6 +1,6 @@
 import React from "react";
 import { FaCheckCircle } from "react-icons/fa";
-import instructorImg from "../assets/massageCupping.jpeg";
+import instructorImg from "../../assets/practitioners.png";
 
 const points = [
   "Over 13 years teaching Hijama nationally and internationally",
@@ -35,7 +35,7 @@ export default function Instructor() {
           <div className="border-l-4 border-green-600 pl-4 mb-6">
             <span className="text-green-600 text-2xl font-serif">"</span>
             <p className="text-blue-900 italic text-lg font-serif leading-relaxed">
-  Our mission is not just to certify — it is to equip every student
+  Our mission is not just to certify    it is to equip every student
   with the knowledge, ethics, and confidence to revive Prophetic
   medicine in their communities.
 </p>

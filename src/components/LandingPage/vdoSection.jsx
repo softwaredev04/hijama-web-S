@@ -1,5 +1,6 @@
 import React from "react";
-import video from "../assets/Mvdo.mp4";
+import video from "../../assets/Mvdo.mp4";
+
 
 export default function VideoSection() {
   return (

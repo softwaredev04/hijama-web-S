@@ -1,17 +1,17 @@
 import React from "react";
 import { FaSyncAlt, FaStar, FaHeartbeat, FaShieldAlt } from "react-icons/fa";
-import educationImg from "../assets/massageCupping.jpeg";
+import educationImg from "../../assets/massageCupping.jpeg";
 
 const topics = [
   {
     icon: <FaSyncAlt />,
     title: "What is Hijama?",
-    desc: "Hijama (wet cupping) is a Prophetic healing practice in which cups are applied to the skin to draw out stagnant blood — promoting circulation, detoxification, and holistic wellness.",
+    desc: "Hijama (wet cupping) is a Prophetic healing practice in which cups are applied to the skin to draw out stagnant blood    promoting circulation, detoxification, and holistic wellness.",
   },
   {
     icon: <FaStar />,
     title: "Benefits of Hijama",
-    desc: "From relieving chronic pain and improving blood flow to supporting immunity and reducing stress — Hijama offers wide-ranging, documented health benefits rooted in both tradition and research.",
+    desc: "From relieving chronic pain and improving blood flow to supporting immunity and reducing stress    Hijama offers wide-ranging, documented health benefits rooted in both tradition and research.",
   },
   {
     icon: <FaHeartbeat />,

@@ -29,7 +29,7 @@ const features = [
     number: "05",
     icon: <FaHeadset />,
     title: "Ongoing Student Support",
-    desc: "Our team is with you from enrolment to practice — and beyond.",
+    desc: "Our team is with you from enrolment to practice    and beyond.",
   },
   {
     number: "06",
@@ -56,7 +56,7 @@ export default function WhyChooseUs() {
         </div>
         <p className="text-gray-500 text-sm leading-relaxed max-w-sm md:mt-8">
           For over a decade, the UK's most trusted Hijama certification academy
-          — combining Prophetic tradition with professional modern training.
+             combining Prophetic tradition with professional modern training.
         </p>
       </div>
 
